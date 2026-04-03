@@ -42,3 +42,5 @@ A Streamlit + FastAPI travel Q&A app with Retrieval-Augmented Generation (RAG) u
 
 This project is open-source under the MIT License (see `LICENSE`).
 # LLM-Powered-Travel-Assistant-Chatbot-Using-RAG-Architecture
+
+<img width="1907" height="972" alt="Screenshot 2026-04-03 122319" src="https://github.com/user-attachments/assets/1f498609-d8a5-46b0-947b-e7781f97c564" />
